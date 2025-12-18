@@ -1,0 +1,15 @@
+src/
+ ├── pages/
+ │    ├── Login.js
+ │    ├── Dashboard.js
+ │    ├── Keuangan.js
+ │    ├── Barang.js
+ │    └── Admin.js
+ ├── components/
+ │    ├── Navbar.js
+ │    ├── AbsenCard.js
+ │    ├── KeuanganCard.js
+ │    └── BarangCard.js
+ ├── firebase.js
+ ├── App.js
+ └── index.js
